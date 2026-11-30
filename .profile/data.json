@@ -1,5 +1,5 @@
 {
- "key": "dd662771",
+ "key": "bfab141b",
  "stars": 7,
  "contributions": 214,
  "repos": 34,
@@ -113,9 +113,13 @@
    {
     "c": 0,
     "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
     "today": true
    },
-   null,
    null,
    null,
    null,
