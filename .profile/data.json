@@ -1,8 +1,8 @@
 {
- "key": "e3186710",
- "stars": 7,
- "contributions": 206,
- "repos": 34,
+ "key": "7222fc54",
+ "stars": 8,
+ "contributions": 232,
+ "repos": 35,
  "followers": 13,
  "languages": [
   [
@@ -18,6 +18,10 @@
    9766860
   ],
   [
+   "GDScript",
+   1228300
+  ],
+  [
    "HTML",
    167864
   ],
@@ -28,10 +32,6 @@
   [
    "Linker Script",
    55320
-  ],
-  [
-   "XC",
-   53464
   ]
  ],
  "days": [
@@ -99,19 +99,19 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 12,
     "day": 25,
     "today": false
    },
    {
-    "c": 0,
+    "c": 6,
     "day": 26,
     "today": false
    }
   ],
   [
    {
-    "c": 0,
+    "c": 8,
     "day": 27,
     "today": true
    },
@@ -124,7 +124,7 @@
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 3,
   "longest": 3
  },
  "pins": [
@@ -167,6 +167,15 @@
     "pygame",
     "pygame-example"
    ]
+  },
+  {
+   "name": "SVO2",
+   "url": "https://github.com/dttric/SVO2",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "GDScript",
+   "topics": []
   },
   {
    "name": "LeagueTracker",
